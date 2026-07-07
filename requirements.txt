@@ -1,0 +1,6 @@
+ipykernel
+langchain_core
+langchain_community
+langchain_core
+langchain_huggingface
+langchain_groq
